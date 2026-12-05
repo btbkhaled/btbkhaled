@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<style>
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; width: 1200px; height: 320px; overflow: hidden;
+    background: #0b1620; color: #f4f1ea;
+    font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    position: relative;
+  }
+  body::before {
+    content: ""; position: absolute; inset: 0;
+    background:
+      radial-gradient(640px 360px at 88% 10%, rgba(45, 212, 191, .18), transparent 70%),
+      radial-gradient(520px 320px at 4% 110%, rgba(96, 165, 250, .14), transparent 68%);
+  }
+  body::after {
+    content: ""; position: absolute; inset: 0;
+    background-image:
+      linear-gradient(rgba(255,255,255,.035) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(255,255,255,.035) 1px, transparent 1px);
+    background-size: 40px 40px;
+    mask-image: linear-gradient(90deg, transparent, black 30%, black 75%, transparent);
+  }
+  .wrap { position: relative; z-index: 2; height: 100%; display: flex; align-items: center; justify-content: space-between; padding: 0 64px; }
+  .left { max-width: 760px; }
+  .kicker { font-size: 12px; letter-spacing: .22em; text-transform: uppercase; color: #8fb3b0; font-weight: 700; }
+  h1 { margin: 12px 0 0; font-family: Georgia, "Times New Roman", serif; font-size: 64px; line-height: .95; letter-spacing: -.045em; font-weight: 500; }
+  h1 span { color: #5eead4; font-style: italic; }
+  .sub { margin-top: 14px; font-size: 19px; color: #c9d6d5; letter-spacing: .01em; }
+  .tag { margin-top: 10px; font-size: 14px; color: #7f969a; }
+  .chips { display: flex; gap: 8px; margin-top: 20px; }
+  .chip { border: 1px solid rgba(255,255,255,.14); border-radius: 999px; padding: 6px 12px; font-size: 11px; color: #b9c9c8; background: rgba(255,255,255,.04); }
+  .right { width: 300px; height: 220px; position: relative; }
+  .ring { position: absolute; border: 1px solid rgba(94,234,212,.22); border-radius: 50%; }
+  .ring.one { width: 220px; height: 220px; right: 20px; top: 0; }
+  .ring.two { width: 150px; height: 150px; right: 55px; top: 35px; border-color: rgba(96,165,250,.25); }
+  .core { position: absolute; right: 116px; top: 96px; width: 28px; height: 28px; border-radius: 50%; background: #5eead4; box-shadow: 0 0 40px rgba(94,234,212,.45); }
+  .node { position: absolute; width: 9px; height: 9px; border-radius: 50%; background: #60a5fa; }
+  .n1 { right: 22px; top: 46px; } .n2 { right: 238px; top: 78px; background: #f59e0b; } .n3 { right: 186px; top: 194px; }
+  .n4 { right: 54px; top: 176px; background: #5eead4; } .n5 { right: 246px; top: 158px; }
+  .line { position: absolute; right: 28px; bottom: 8px; width: 244px; height: 60px; opacity: .75; }
+  .footer { position: absolute; z-index: 2; left: 64px; bottom: 18px; font-size: 11px; color: #647b80; letter-spacing: .08em; text-transform: uppercase; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="left">
+      <div class="kicker">PharmD · MBA · AI & Health Innovation</div>
+      <h1>Khaled <span>Ben Taieb</span></h1>
+      <div class="sub">Clinical evidence, patient-reported outcomes & applied LLMs.</div>
+      <div class="tag">I build systems that make clinical data more useful — and more honest about what it can support.</div>
+      <div class="chips">
+        <span class="chip">PROMs / ePROs</span>
+        <span class="chip">Clinical AI</span>
+        <span class="chip">Python · TypeScript</span>
+        <span class="chip">Next.js</span>
+      </div>
+    </div>
+    <div class="right">
+      <div class="ring one"></div>
+      <div class="ring two"></div>
+      <div class="core"></div>
+      <div class="node n1"></div><div class="node n2"></div><div class="node n3"></div><div class="node n4"></div><div class="node n5"></div>
+      <svg class="line" viewBox="0 0 244 60" fill="none">
+        <path d="M2 40 H42 L54 18 L68 52 L82 30 L96 40 H126 L138 12 L152 50 L166 28 L180 40 H242" stroke="#5eead4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </div>
+  </div>
+  <div class="footer">Tunis · Bern · open to AI project management & clinical data roles</div>
+</body>
+</html>
