@@ -9,7 +9,9 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Khaled_Ben_Taieb-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/khaledbentaieb)
 [![Email](https://img.shields.io/badge/Email-bt.khaled@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:bt.khaled@gmail.com)
 [![Location](https://img.shields.io/badge/Tunis,_Tunisia-Open_to_relocation-0E6B5C?style=flat-square&logo=googlemaps&logoColor=white)](#)
-[![Open to work](https://img.shields.io/badge/Open_to-AI_Project_Management_%7C_Clinical_Data_%26_AI-B45309?style=flat-square)](#lets-connect)
+[![Open to work](https://img.shields.io/badge/Open_to_work-0E6B5C?style=flat-square)](#lets-connect)
+
+<sub>AI Project Management · Clinical Data & AI</sub>
 
 </div>
 
