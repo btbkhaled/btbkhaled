@@ -4,7 +4,7 @@
 
 <div align="center">
 
-### Clinical evidence · patient-reported outcomes · applied LLMs
+### Clinical evidence · applied LLMs · bioprocess & pharmacovigilance
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Khaled_Ben_Taieb-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/khaledbentaieb)
 [![Email](https://img.shields.io/badge/Email-bt.khaled@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:bt.khaled@gmail.com)
@@ -103,6 +103,28 @@ Registry intelligence, endpoint classification, synthetic longitudinal PROMs, mi
 [Live](https://clinical-trials-patient-outcomes-in.vercel.app) · [Repo](https://github.com/btbkhaled/clinical-trials-patient-outcomes-intelligence)
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://bioprocess-digital-twin.vercel.app"><img src="assets/project-06.png" alt="BioNsight Bioprocess Digital Twin" width="100%" /></a>
+
+### 06 · BioNsight · Bioprocess Digital Twin
+A mechanistic *E. coli* fed-batch twin: calibrated Monod and acetate kinetics, oxygen transfer, design search, Sobol sensitivity and synthetic fault detection.
+
+`Python` `PyTorch` `SciPy` `Next.js`
+
+[Live](https://bioprocess-digital-twin.vercel.app) · [Repo](https://github.com/btbkhaled/bioprocess-digital-twin)
+</td>
+<td width="50%" valign="top">
+<a href="https://pharmacovigilance-signal-detection.vercel.app"><img src="assets/project-07.png" alt="Signal Desk Pharmacovigilance" width="100%" /></a>
+
+### 07 · Signal Desk · Pharmacovigilance
+FAERS signal detection at scale: 1.47M deduplicated cases, ROR/PRR disproportionality, indication-confounding flags, temporal comparison and serious-outcome NLP triage.
+
+`Python` `FAERS` `NLP` `Next.js`
+
+[Live](https://pharmacovigilance-signal-detection.vercel.app) · [Repo](https://github.com/btbkhaled/pharmacovigilance-signal-detection)
+</td>
+</tr>
 </table>
 
 ---
@@ -153,7 +175,10 @@ Registry intelligence, endpoint classification, synthetic longitudinal PROMs, mi
 ![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
 ![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
 ![R](https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
 ![Clinical research](https://img.shields.io/badge/Clinical_research-PROMs_%2F_ePROs-0E6B5C?style=flat-square)
+![Bioprocess](https://img.shields.io/badge/Bioprocess-digital_twins-0F766E?style=flat-square)
+![Pharmacovigilance](https://img.shields.io/badge/Pharmacovigilance-FAERS-BE123C?style=flat-square)
 
 </div>
 
@@ -167,7 +192,7 @@ Registry intelligence, endpoint classification, synthetic longitudinal PROMs, mi
 
 ## Let's connect
 
-I'm open to roles and collaborations in **clinical data science, AI project management, digital health and evidence generation**.
+I'm open to roles and collaborations in **clinical data science, AI project management, digital health, evidence generation, bioprocess digital twins and pharmacovigilance**.
 
 - 📍 Tunis, Tunisia · open to relocation and remote
 - ✉️ [bt.khaled@gmail.com](mailto:bt.khaled@gmail.com)
