@@ -197,7 +197,7 @@ I'm open to roles and collaborations in **clinical data science, AI project mana
 - 📍 Tunis, Tunisia · open to relocation and remote
 - ✉️ [bt.khaled@gmail.com](mailto:bt.khaled@gmail.com)
 - 💼 [linkedin.com/in/khaledbentaieb](https://linkedin.com/in/khaledbentaieb)
-- 🧪 [Live portfolio](https://clinical-trials-patient-outcomes-in.vercel.app)
+- 🧬 [BioNsight](https://bioprocess-digital-twin.vercel.app) · 🛡️ [Signal Desk](https://pharmacovigilance-signal-detection.vercel.app)
 
 <div align="center">
 
